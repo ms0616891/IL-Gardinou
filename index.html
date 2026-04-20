@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Il Giardino — Authentic Italian Fine Dining</title>
+  <link rel="stylesheet" href="./style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Cinzel:wght@400;500;700&family=Lato:wght@300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <span class="nav-logo">IG</span>
+      <span class="nav-title">IL Gardinou</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Reserve</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="dark-toggle" id="darkToggle" aria-label="Toggle dark mode">
+        <span class="toggle-icon">🌙</span>
+      </button>
+      <button class="btn-reserve" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Reserve a Table</button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#home" onclick="closeMobileMenu()">Home</a></li>
+      <li><a href="#menu" onclick="closeMobileMenu()">Menu</a></li>
+      <li><a href="#about" onclick="closeMobileMenu()">About</a></li>
+      <li><a href="#gallery" onclick="closeMobileMenu()">Gallery</a></li>
+      <li><a href="#contact" onclick="closeMobileMenu()">Reserve</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-pre animate-fade-up delay-1">Est. 1987 · Roma, Italia</p>
+      <h1 class="hero-title animate-fade-up delay-2">
+        <span class="title-script">IL</span>
+        <span class="title-block">Gardinou</span>
+      </h1>
+      <p class="hero-tagline animate-fade-up delay-3">A Taste of Italy in Every Bite</p>
+      <div class="hero-divider animate-fade-up delay-4">
+        <span></span><span class="diamond">◆</span><span></span>
+      </div>
+      <p class="hero-desc animate-fade-up delay-5">Authentic flavors from the heart of Rome, crafted with century-old recipes and the finest ingredients from across Italy.</p>
+      <div class="hero-actions animate-fade-up delay-6">
+        <button class="btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Reserve a Table</button>
+        <button class="btn-outline" onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">Explore Menu</button>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-flag">
+      <span class="flag-green"></span>
+      <span class="flag-white"></span>
+      <span class="flag-red"></span>
+    </div>
+  </section>
+
+  <!-- STRIP -->
+  <div class="strip">
+    <span>Authentic Italian Cuisine</span>
+    <span class="strip-dot">◆</span>
+    <span>Fine Dining Experience</span>
+    <span class="strip-dot">◆</span>
+    <span>Est. 1987</span>
+    <span class="strip-dot">◆</span>
+    <span>Rome, Italy</span>
+    <span class="strip-dot">◆</span>
+    <span>Michelin Starred</span>
+    <span class="strip-dot">◆</span>
+    <span>Authentic Italian Cuisine</span>
+    <span class="strip-dot">◆</span>
+    <span>Fine Dining Experience</span>
+    <span class="strip-dot">◆</span>
+    <span>Est. 1987</span>
+    <span class="strip-dot">◆</span>
+    <span>Rome, Italy</span>
+    <span class="strip-dot">◆</span>
+    <span>Michelin Starred</span>
+  </div>
+
+  <!-- MENU -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <p class="section-pre">Our Offerings</p>
+        <h2 class="section-title">La Nostra Cucina</h2>
+        <p class="section-sub">Each dish is a journey through Italy's rich culinary heritage</p>
+      </div>
+
+      <div class="menu-tabs scroll-reveal">
+        <button class="tab active" data-tab="pizza">🍕 Pizza</button>
+        <button class="tab" data-tab="pasta">🍝 Pasta</button>
+        <button class="tab" data-tab="desserts">🍰 Desserts</button>
+        <button class="tab" data-tab="drinks">🍷 Drinks</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about-section" id="about">
+    <div class="about-image-col scroll-reveal-left">
+      <div class="about-img-frame">
+        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=700&q=80" alt="Chef Marco Ricci" />
+        <div class="about-img-badge">
+          <span class="badge-num">37</span>
+          <span class="badge-text">Years of Excellence</span>
+        </div>
+      </div>
+    </div>
+    <div class="about-text-col scroll-reveal-right">
+      <p class="section-pre">Our Story</p>
+      <h2 class="section-title">La Nostra Storia</h2>
+      <div class="about-divider"><span></span><span class="diamond">◆</span><span></span></div>
+      <p class="about-body">Founded in 1987 by Chef Marco Ricci in the heart of Rome, Il Giardino was born from a simple dream: to share the authentic flavors of his grandmother's kitchen with the world. Marco trained under the great masters of Italian cuisine in Florence and Naples before returning home to open what would become one of Rome's most celebrated restaurants.</p>
+      <p class="about-body">Today, carrying forward that same passion, we source every ingredient with obsessive care — San Marzano tomatoes from Campania, Parmigiano-Reggiano aged 36 months, handmade pasta crafted fresh each morning, and extra virgin olive oil from our own grove in Tuscany.</p>
+      <div class="about-stats">
+        <div class="stat"><span class="stat-num">2</span><span class="stat-label">Michelin Stars</span></div>
+        <div class="stat"><span class="stat-num">47</span><span class="stat-label">Menu Items</span></div>
+        <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Wine Labels</span></div>
+      </div>
+      <div class="about-signature">
+        <img src="https://images.unsplash.com/photo-1514190051997-0f6f39ca5cde?w=120&q=80" alt="Chef" class="chef-avatar" />
+        <div>
+          <p class="chef-name">Chef Marco Ricci</p>
+          <p class="chef-title">Founder & Executive Chef</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <p class="section-pre">Visual Journey</p>
+        <h2 class="section-title">La Galleria</h2>
+        <p class="section-sub">A glimpse into the world of Il Giardino</p>
+      </div>
+      <div class="gallery-grid scroll-reveal">
+        <div class="gallery-item tall">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Restaurant ambiance" />
+          <div class="gallery-overlay"><span>The Ambiance</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=600&q=80" alt="Fresh pasta" />
+          <div class="gallery-overlay"><span>Fresh Pasta</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600&q=80" alt="Wood fired pizza" />
+          <div class="gallery-overlay"><span>Wood-Fired Pizza</span></div>
+        </div>
+        <div class="gallery-item wide">
+          <img src="https://images.unsplash.com/photo-1551183053-bf91798d792a?w=800&q=80" alt="Italian table" />
+          <div class="gallery-overlay"><span>The Table</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1560180474-e8563fd75bab?w=600&q=80" alt="Tiramisu" />
+          <div class="gallery-overlay"><span>Il Tiramisù</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=600&q=80" alt="Wine selection" />
+          <div class="gallery-overlay"><span>Wine Cellar</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <div class="contact-wrapper">
+      <div class="contact-info scroll-reveal-left">
+        <p class="section-pre">Find Us</p>
+        <h2 class="section-title">Vieni a Trovarci</h2>
+        <div class="contact-divider"><span></span><span class="diamond">◆</span><span></span></div>
+        <div class="info-items">
+          <div class="info-item">
+            <span class="info-icon">📍</span>
+            <div>
+              <strong>Address</strong>
+              <p>Via della Vigna Nuova, 12<br>00186 Roma, Italia</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">🕐</span>
+            <div>
+              <strong>Hours</strong>
+              <p>Tue – Sun: 12:00 – 15:00<br>Dinner: 19:00 – 23:30</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">📞</span>
+            <div>
+              <strong>Telephone</strong>
+              <p>+39 06 1234 5678</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">✉️</span>
+            <div>
+              <strong>Email</strong>
+              <p>reservations@ilgiardino.it</p>
+            </div>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-btn">Instagram</a>
+          <a href="#" class="social-btn">Facebook</a>
+          <a href="#" class="social-btn">TripAdvisor</a>
+        </div>
+      </div>
+
+      <div class="reservation-form-col scroll-reveal-right">
+        <div class="form-card">
+          <h3 class="form-title">Reserve Your Table</h3>
+          <p class="form-sub">We look forward to welcoming you</p>
+          <form id="reservationForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">Full Name</label>
+                <input type="text" id="fname" placeholder="Marco Rossi" />
+                <span class="err" id="fnameErr"></span>
+              </div>
+              <div class="form-group">
+                <label for="femail">Email</label>
+                <input type="email" id="femail" placeholder="marco@email.com" />
+                <span class="err" id="femailErr"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fdate">Date</label>
+                <input type="date" id="fdate" />
+                <span class="err" id="fdateErr"></span>
+              </div>
+              <div class="form-group">
+                <label for="ftime">Time</label>
+                <select id="ftime">
+                  <option value="">Select time</option>
+                  <option>12:00</option><option>12:30</option><option>13:00</option>
+                  <option>13:30</option><option>19:00</option><option>19:30</option>
+                  <option>20:00</option><option>20:30</option><option>21:00</option>
+                  <option>21:30</option><option>22:00</option>
+                </select>
+                <span class="err" id="ftimeErr"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fguests">Guests</label>
+                <select id="fguests">
+                  <option value="">Select guests</option>
+                  <option>1 Guest</option><option>2 Guests</option>
+                  <option>3 Guests</option><option>4 Guests</option>
+                  <option>5 Guests</option><option>6 Guests</option>
+                  <option>7+ Guests (call us)</option>
+                </select>
+                <span class="err" id="fguestsErr"></span>
+              </div>
+              <div class="form-group">
+                <label for="fphone">Phone</label>
+                <input type="tel" id="fphone" placeholder="+39 06 ..." />
+              </div>
+            </div>
+            <div class="form-group full">
+              <label for="fnotes">Special Requests</label>
+              <textarea id="fnotes" rows="3" placeholder="Allergies, occasion, seating preference..."></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Confirm Reservation</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="nav-logo">IG</span>
+        <p class="footer-tagline">A Taste of Italy in Every Bite</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">© 2026 Il Giardino. All rights reserved. · Roma, Italia</p>
+    </div>
+  </footer>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast">
+    <span class="toast-icon">✔️</span>
+    <div>
+      <strong>Reservation Successful!</strong>
+      <p>We'll confirm via email shortly. Grazie!</p>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
